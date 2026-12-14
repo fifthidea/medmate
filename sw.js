@@ -33,7 +33,7 @@ const FILES = [
   "./dist/fluid-time-calculator.js",
   "./fonts/Yekan.ttf",
   "./image/Favicon/favicon.ico",
-  "./image/menu/1.png",
+  "./image/OTHERS APPS/trd.png",
   "./image/OTHERS APPS/ped.png",
   "./image/OTHERS APPS/abg.png",
   "./image/battll.png",

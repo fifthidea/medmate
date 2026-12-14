@@ -41,6 +41,7 @@ window.TRANSLATIONS = {
 
     // --- منوی کناری ---
 	'menu.bgexpert':		{ fa: 'تفسیر گاز های خونی', en: 'Blood Gas Expert' },
+	'menu.trolleydrugs':	{ fa: 'دارو های ترالی احیا', en: 'Emergency Trolley Drugs' },
 	'menu.pedicalc':		{ fa: 'محاسبه گر دوز داروهای کودکان', en: 'Pediatric Calculator' },
     'menu.intro':          { fa: 'معرفی برنامه', en: 'App Introduction' },
     'menu.update':         { fa: 'بروزرسانی برنامه', en: 'Update App' },
