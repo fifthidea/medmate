@@ -20,41 +20,11 @@ Available at:
 - Fully responsive design
 - No installation or plugins required
 
-## Development Team
-
-### Scientific Supervisor:
-
-**Dr. Amir Salari**  
-
-Emergency & Critical Care Instructor, Tehran University of Medical SciencesTehran University of Medical Sciences  
-
-📞 +98 912 406 5510
-
-### Developer & Designer:
-
-**Tavakol Piri**  
-
-Medical Ward Nurse  Imam Khomeini Hospital Complex  
-
-📞 +98 990 541 5680
-
 ## How to Use
 1. Visit [fifthidea.github.io/medmate](https://fifthidea.github.io/medmate)
 2. Select your desired calculation tool
 3. Enter patient parameters
 4. Results will display automatically
-
-## Support & Contact
-
-For technical issues or suggestions:
-
-  **Dr. Amir Salari**
-  
-- Email: Salaramir@gmail.com
-- 
-  **Tavakol Piri**
-  
-- Email: tavakol.p97@gmail.com
 
 ## Development & Testing
 
@@ -106,4 +76,3 @@ Edit files in `css/parts/` and run `npm run build` to regenerate `css/styles.css
 ## Disclaimer
 This application is not a substitute for professional medical judgment. All results should be verified by qualified medical personnel.
 
-© All rights reserved for MedMate - 2025
