@@ -624,6 +624,7 @@ window.TRANSLATIONS = {
             case 'mg/kg/min':  return (d * w * 60);
             case 'mg/kg/h':    return (d * w);
             case 'mg/h':       return d;
+			case 'mg/24h':     return d / 24;
             case 'mg/min':     return d * 60;
             case 'U/kg/min':   return (d * w * 60);
             case 'U/kg/h':     return (d * w);
@@ -2867,7 +2868,7 @@ window.addEventListener('beforeinstallprompt', (e) => {
 });
 
 // Keep this value synchronized with version.json and sw.js.
-const MEDMATE_APP_VERSION = '1.0.8';
+const MEDMATE_APP_VERSION = '1.0.9';
 const MEDMATE_CACHE_PREFIX = 'medmate-pwa-';
 let medmatePwaRegistration = null;
 let medmateUpdateCheckRunning = false;
